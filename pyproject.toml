@@ -1,0 +1,13 @@
+[project]
+name = "rss-digest-builder"
+version = "0.1.0"
+description = "Build a deduplicated Markdown digest from RSS and Atom feeds."
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{ name = "zk77cac" }]
+
+[project.scripts]
+rssdigest = "rssdigest.cli:main"
+
+[tool.setuptools]
+packages = ["rssdigest"]
